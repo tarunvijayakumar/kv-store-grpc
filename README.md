@@ -1,6 +1,8 @@
 # <img src="https://raw.githubusercontent.com/priyangshupal/documentation-images/main/grpc-raft-consensus/raft-grpc-logo.svg" alt="logo" height=45 valign="top" /> Key/value store using raft-consensus protocol and gRPC
 
-
+<div align=center >
+  <img src="https://raw.githubusercontent.com/priyangshupal/documentation-images/main/grpc-raft-consensus/grpc-raft-consensus-demo.gif" width="85%" style="box-shadow: 3px 3px 10px gray;"/>
+</div>
 
 <br />
 
