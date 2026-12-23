@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/priyangshupal/documentation-images/main/grpc-raft-consensus/raft-grpc-logo.svg" alt="logo" height=45 valign="top" /> Key/value store using raft-consensus protocol and gRPC
+#  Key/value store using raft-consensus protocol and gRPC
 
 <br />
 
