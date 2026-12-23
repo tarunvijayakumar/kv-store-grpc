@@ -1,0 +1,39 @@
+# Runtime & Toolchain ---
+
+go>=1.22.2
+
+git>=2.0.0
+
+
+
+# --- Optional (only needed to regenerate pb/*.pb.go from proto/*.proto) ---
+
+protoc
+
+protoc-gen-go
+
+protoc-gen-go-grpc
+
+
+
+# --- Go Direct Module Dependencies (from go.mod / go test output) ---
+
+github.com/hashicorp/go-memdb==v1.3.4
+
+github.com/stretchr/testify==v1.9.0
+
+google.golang.org/grpc==v1.65.0
+
+google.golang.org/protobuf==v1.34.1
+
+
+
+# --- Quick Setup Commands (Windows CMD) ---
+
+# go mod tidy
+
+# go test -v ./...
+
+# mkdir dist && go build -o dist\raft-consensus.exe .
+
+# dist\raft-consensus.exe
